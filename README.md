@@ -75,6 +75,7 @@ I'm always interested in connecting with AI engineers, developers, recruiters, a
 - **GitHub:** [@saif-ul-rahman](https://github.com/saif-ul-rahman)
 - **LinkedIn:** [My LinkedIn Profile](www.linkedin.com/in/saif-ul-rehman)
 - **Email:** saifulrehman881@gmail.com
+-  Contact: [+92 302 2388990](https://wa.me/923022388990)
 ---
 
 > "Learning by building, growing through experience, and turning ideas into intelligent solutions."
